@@ -98,7 +98,6 @@ html(f"""<div class="nav"><span class="brand">Riskal</span><span>
 Recommended action: reminder required<br>Buyer strategy: information-oriented</div></div>
 <div id="how" class="cols">
 <div><h3>Describe the vehicle</h3>Enter nine details a seller already has, from mileage to transmission.</div>
-<div><h3>Compare it with patterns</h3>An autoencoder and a Gaussian mixture model place it in one of three vehicle groups.</div>
 <div><h3>Plan the conversation</h3>Each group comes with a risk level, a next action and a buyer strategy.</div></div>
 <div id="score"></div>""")
 
