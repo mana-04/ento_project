@@ -15,6 +15,7 @@ LEVELS = [  # risk, recommended action, buyer strategy, colour
 ]
 
 st.markdown("""<style>
+@import url('https://fonts.googleapis.com/css2?family=Elsie:wght@900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@600;700&display=swap');
 .stApp, .stApp p, .stApp label, .stApp button, .stApp input {font-family:'Barlow',Arial,sans-serif}
 .stApp h1,.stApp h2,.stApp h3 {font-family:'Barlow Semi Condensed','Arial Narrow',sans-serif;color:#10222e}
@@ -47,6 +48,19 @@ a:focus-visible {outline:3px solid #f2b134;outline-offset:3px}
 .cta:hover {transform:translateY(-2px)}
 #how > div {border-top:4px solid #f2b134;padding-top:1rem}
 @media (prefers-reduced-motion:reduce) {html {scroll-behavior:auto}.cta {transition:none}}
+/* one page width for every section */
+.stApp [data-testid="stMainBlockContainer"] {max-width:100%!important;padding-left:4vw!important;padding-right:4vw!important}
+.stApp .brand {font:900 3.4rem 'Elsie',Georgia,serif;color:#10222e}
+.stApp .hero,.stApp .foot {width:calc(100% + 8vw);max-width:none;margin-left:-4vw;padding-left:4vw;padding-right:4vw}
+.sample {width:100%;max-width:560px;justify-self:end}
+#how {gap:3vw;margin:1rem 0 3.5rem}
+#how h3 {font-size:1.8rem}
+#how > div, #how p {font-size:1.2rem}
+.stApp [data-testid="stTabs"] button p {font-size:1.3rem}
+.stApp [data-testid="stForm"] {padding:2.5rem 3vw}
+.stApp [data-testid="stWidgetLabel"] p {font-size:1.15rem}
+.stApp [data-testid="stFormSubmitButton"] button {padding:.8rem 2.5rem}
+@media (max-width:640px) {.stApp .brand {font-size:2.6rem}.sample {justify-self:stretch}}
 </style>""", unsafe_allow_html=True)
 
 
