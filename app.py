@@ -8,7 +8,6 @@ import streamlit as st
 
 st.set_page_config(page_title="Riskal | Used-vehicle risk screening", page_icon="🚗", layout="wide")
 
-CONTACT = "manahila205@gmail.com"
 LEVELS = [  # risk, recommended action, buyer strategy, colour
     ("Low risk", "Standard follow-up", "Quick close", "#1f7a4d"),
     ("Medium risk", "Reminder required", "Information-oriented", "#9a6200"),
@@ -39,6 +38,15 @@ html {scroll-behavior:smooth}
 .foot {background:#10222e;color:#d5dee3;border-radius:18px;padding:2rem;margin-top:3rem}
 .foot a {color:#f2b134!important}
 a:focus-visible {outline:3px solid #f2b134;outline-offset:3px}
+/* full-width dark bands */
+.stMain {overflow-x:hidden}
+.stApp .hero,.stApp .foot {width:100vw;margin-left:calc(50% - 50vw);border-radius:0;box-sizing:border-box;padding-left:max(1.5rem,calc(50vw - 536px));padding-right:max(1.5rem,calc(50vw - 536px))}
+.stApp .hero {min-height:min(78vh,680px);align-content:center}
+.sample {box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.cta {transition:transform .15s}
+.cta:hover {transform:translateY(-2px)}
+#how > div {border-top:4px solid #f2b134;padding-top:1rem}
+@media (prefers-reduced-motion:reduce) {html {scroll-behavior:auto}.cta {transition:none}}
 </style>""", unsafe_allow_html=True)
 
 
@@ -67,8 +75,7 @@ def load_profile():
 
 html(f"""<div class="nav"><span class="brand">Riskal</span><span>
 <a href="#how" target="_self">How it works</a>
-<a href="#score" target="_self">Score a vehicle</a>
-<a href="mailto:{CONTACT}">Contact</a></span></div>
+<a href="#score" target="_self">Score a vehicle</a></span></div>
 <div class="hero"><div>
 <h1>Know the risk before you sell the car.</h1>
 <p>Riskal screens a used vehicle from its age, mileage, condition and specifications, then suggests how to follow up with the buyer.</p>
@@ -158,4 +165,4 @@ with tab_file:
 html(f"""<div class="foot"><div class="cols">
 <div><h3 style="color:#fff">Built for</h3>Used-car dealers and private sellers who want a consistent first screening before negotiating.</div>
 <div><h3 style="color:#fff">What it is not</h3>A screening aid. It does not replace a mechanical inspection or a title and accident history check.</div>
-<div><h3 style="color:#fff">Try it with us</h3>Run a car lot? </a>.</div></div>Riskal</div>""")
+</div>Riskal</div>""")
