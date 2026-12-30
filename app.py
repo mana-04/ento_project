@@ -158,4 +158,4 @@ with tab_file:
 html(f"""<div class="foot"><div class="cols">
 <div><h3 style="color:#fff">Built for</h3>Used-car dealers and private sellers who want a consistent first screening before negotiating.</div>
 <div><h3 style="color:#fff">What it is not</h3>A screening aid. It does not replace a mechanical inspection or a title and accident history check.</div>
-<div><h3 style="color:#fff">Try it with us</h3>Run a car lot? Write to <a href="mailto:{CONTACT}">{CONTACT}</a>.</div></div>Riskal</div>""")
+<div><h3 style="color:#fff">Try it with us</h3>Run a car lot? </a>.</div></div>Riskal</div>""")
